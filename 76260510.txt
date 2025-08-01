@@ -1,0 +1,22 @@
+Student ID: 76260510
+Name: Bibek Poudel
+
+--- New Marks ---
+Mark 1: 67
+Mark 2: 78
+Mark 3: 78
+Mark 4: 89
+Mark 5: 89
+Mark 6: 89
+Average: 81.67
+Result: Pass
+
+--- Updated Marks ---
+Mark 1: 88
+Mark 2: 98
+Mark 3: 99
+Mark 4: 92
+Mark 5: 93
+Mark 6: 95
+Average: 94.17
+Result: Pass

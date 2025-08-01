@@ -1,0 +1,12 @@
+Student ID: 80419661
+Name: Bishwa
+
+--- New Marks ---
+Mark 1: 45
+Mark 2: 65
+Mark 3: 78
+Mark 4: 99
+Mark 5: 98
+Mark 6: 98
+Average: 80.50
+Result: Pass

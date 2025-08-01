@@ -1,0 +1,12 @@
+Student ID: 32757937
+Name: Bishwa
+
+--- New Marks ---
+Mark 1: 1
+Mark 2: 33
+Mark 3: 33
+Mark 4: 32
+Mark 5: 32
+Mark 6: 32
+Average: 27.17
+Result: Fail

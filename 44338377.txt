@@ -1,0 +1,12 @@
+Student ID: 44338377
+Name: Bibek Pandey 
+
+--- New Marks ---
+Mark 1: 87
+Mark 2: 88
+Mark 3: 98
+Mark 4: 86
+Mark 5: 85
+Mark 6: 89
+Average: 88.83
+Result: Pass

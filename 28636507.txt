@@ -1,0 +1,22 @@
+Student ID: 28636507
+Name: Bibek 
+
+--- New Marks ---
+Mark 1: 88
+Mark 2: 8
+Mark 3: 99
+Mark 4: 98
+Mark 5: 96
+Mark 6: 84
+Average: 78.83
+Result: Pass
+
+--- Updated Marks ---
+Mark 1: 88
+Mark 2: 98
+Mark 3: 99
+Mark 4: 98
+Mark 5: 89
+Mark 6: 90
+Average: 93.67
+Result: Pass
